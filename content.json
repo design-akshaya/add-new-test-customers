@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "title": "Add new test customer",
+    "footer": "Engage+ · Capillary Technologies"
+  },
+  "topNav": [
+    { "label": "Context", "href": "#context", "hideOnSmall": true },
+    { "label": "Problem", "href": "#problem" },
+    { "label": "What changed", "href": "#what-changed" }
+  ],
+  "opening": {
+    "titleLines": ["Add new", "test customer"],
+    "chips": [
+      { "icon": "email", "title": "Email" },
+      { "icon": "sms", "title": "SMS" },
+      { "icon": "testCustomer", "title": "Test customers" }
+    ],
+    "summary": "Add test customers on the spot, right inside Preview and test. No tickets, no waiting, no duplicate profiles.",
+    "facts": [
+      { "label": "Duration", "value": "1 week" },
+      { "label": "Role", "value": "Design | Research" },
+      { "label": "Status", "badge": "LIVE", "value": "in Engage+" }
+    ]
+  },
+  "hero": {
+    "illustration": "hero-field",
+    "ariaLabel": "The Test customers field offering to add a new test customer"
+  },
+  "subNav": [
+    { "label": "What test customers are for", "href": "#context" },
+    { "label": "Personality", "href": "#personality" },
+    { "label": "User expectations", "href": "#expectations" },
+    { "label": "Current flow", "href": "#current-flow" },
+    { "label": "The problem", "href": "#problem" },
+    { "label": "What changed", "href": "#what-changed" },
+    { "label": "The outcome", "href": "#outcome" }
+  ],
+  "sections": [
+    {
+      "id": "context",
+      "blocks": [
+        { "type": "rule", "text": "What is a test customer used for?" },
+        {
+          "type": "split",
+          "media": { "type": "image", "src": "media/test-customers-field.jpg", "alt": "The Test customers field in Preview and test, listing test groups and individual test customers" },
+          "paragraphs": [
+            "Before a marketer sends a campaign, journey or message for approval, they check it in **Preview and test.** They pick a few test customers and send them the real message, exactly as a customer would get it.",
+            "The people on that list are rarely real customers. They're the client's team, an internal group, a new point of contact, or whoever needs to sign off this time. The list changes from campaign to campaign.",
+            "Until now, everyone on that list had to exist as a full customer profile in **Member Care.** If someone was missing, the marketer couldn't add them from Preview and test. They had to get a profile created first.",
+            "Marketers kept raising tickets for this, and the tickets kept getting escalated."
+          ]
+        },
+        { "type": "turn", "text": "Marketers had to be able to add a test customer", "ghost": "at the moment they needed one", "caption": "(This was the requirement)" }
+      ]
+    },
+    {
+      "id": "personality",
+      "blocks": [
+        {
+          "type": "chapter",
+          "media": { "type": "illustration", "name": "settings" },
+          "title": "The personality of a test customer",
+          "lead": "A test customer isn't really a customer. It's a temporary recipient.",
+          "items": [
+            { "label": "1. Short-lived", "text": "Made for one campaign and usually gets a handful of test sends (typically 5 to 10). After the campaign goes live, it's rarely used again." },
+            { "label": "2. Different every time", "text": "Each campaign brings its own reviewers: clients, internal groups, new points of contact." },
+            { "label": "3. Needed in a hurry", "text": "It's needed one step before approval, when there's no time to wait." },
+            { "label": "4. Doesn't need a full profile", "text": "Only the details needed to receive the test: a name and an email or phone number." },
+            { "label": "5. Creates clutter as a full profile", "text": "One-off profiles pile up in Member Care and on the selection list." }
+          ],
+          "subheading": "Where test customers live",
+          "body": ["`Settings → Test customers`, as either individual or group test customers."],
+          "table": {
+            "head": ["Type", "In Member Care", "After deletion from Settings"],
+            "rows": [
+              ["Older test customers", "Yes, a full customer profile", "Can still be found in Member Care and added again"],
+              ["Added with the new flow", "No, a temporary profile", "Gone. It needs to be added again"]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "expectations",
+      "blocks": [
+        {
+          "type": "chapter",
+          "media": { "type": "illustration", "name": "campaign-steps" },
+          "title": "User expectations",
+          "lead": "The campaign is almost ready. Before sending it for approval, the marketer wants to:",
+          "items": [
+            { "label": "1. Pick", "text": "Pick test customers right there, without leaving the screen." },
+            { "label": "2. Add", "text": "Add anyone who isn't on the list yet, such as a new point of contact or an extra reviewer, in a few seconds." },
+            { "label": "3. Send", "text": "Send the test message, then send for approval." }
+          ],
+          "body": ["**No tickets, no waiting, no checking back.**"]
+        }
+      ]
+    },
+    {
+      "id": "current-flow",
+      "blocks": [
+        {
+          "type": "chapter",
+          "media": { "type": "illustration", "name": "member-care-detour" },
+          "title": "The current flow, and where it breaks",
+          "lead": "When a reviewer doesn't have a profile, here's what happens today:",
+          "items": [
+            { "label": "1. Preview and test", "text": "The marketer picks test customers and finds that someone is missing." },
+            { "label": "2. Leaves for Member Care", "text": "They leave the screen to get a profile created, either themselves or by raising a ticket.", "flag": "Tab switch" },
+            { "label": "3. Member Care", "text": "They collect the person's details and create a full customer profile." },
+            { "label": "4. Waiting", "text": "They wait for that profile to show up in Engage+, checking back by hand.", "flag": "Pause" },
+            { "label": "5. Back to Preview and test", "text": "They return, pick the person, and send the test." }
+          ],
+          "body": ["The marketer switches tabs and loses their train of thought. The flow pauses and depends on someone else's turnaround. All of this happens one step before approval, so the gap is discovered at the last minute, when the campaign was meant to go out."]
+        }
+      ]
+    },
+    {
+      "id": "problem",
+      "blocks": [
+        {
+          "type": "chapter",
+          "media": { "type": "illustration", "name": "clock" },
+          "title": "The problem",
+          "lead": "The marketer finds out a test customer is missing one step before approval, and fixing it means leaving the flow, raising a ticket and waiting.",
+          "items": [
+            { "label": "1. Found too late", "text": "The gap only shows up one step before approval." },
+            { "label": "2. Broken flow", "text": "Fixing it means leaving Preview and test for Member Care." },
+            { "label": "3. Waiting and clutter", "text": "A ticket, a wait, a manual check, and one more one-off profile left in Member Care." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-changed",
+      "blocks": [
+        { "type": "turn", "text": "So we brought test customers", "ghost": "into the flow", "caption": "(What changed)" },
+        { "type": "videoBand", "src": "media/add-new-test-customer.mp4", "poster": "media/add-new-test-customer-poster.jpg", "label": "Video: adding a new test customer from the Test customers field and sending the test message" },
+        {
+          "type": "change",
+          "label": "Change 1",
+          "title": "Add from the field itself",
+          "paragraphs": ["In Preview and test, the marketer types an email or phone number into the Test customers field. If no one matches, they see **\"Add … as test customer.\"** A short form asks for a name and mobile number. They save, the person appears as a selected test customer, and they can send the test straight away. They never leave the screen."],
+          "solves": ["1. Found too late", "2. Broken flow"]
+        },
+        {
+          "type": "chapter",
+          "media": { "type": "illustration", "name": "storage" },
+          "label": "Change 2",
+          "title": "Only what a test needs",
+          "body": ["New test customers are lightweight, temporary profiles stored in `Settings → Test customers`. Nothing is created in Member Care, so there's no ticket, no wait for the profile to sync, and no duplicate profiles."],
+          "note": "The trade-off is intentional: once deleted, a temporary test customer is gone. Adding it again takes seconds.",
+          "solves": ["3. Waiting and clutter"]
+        },
+        { "type": "videoBand", "src": "media/existing-profile.mp4", "label": "Video: entering an email that belongs to an existing customer, and a phone number that matches another profile" },
+        {
+          "type": "change",
+          "label": "Change 3",
+          "title": "Recognises who already exists",
+          "paragraphs": [
+            "If the email belongs to a customer who's already registered, the marketer sees that profile and uses it, instead of creating a second one. It's part of the same flow, but it isn't saved as a new test customer.",
+            "If the phone number matches another profile, saving is blocked with a clear message and the marketer enters a different number. Existing data stays clean."
+          ],
+          "solves": ["3. Waiting and clutter"]
+        }
+      ]
+    },
+    {
+      "id": "outcome",
+      "blocks": [
+        { "type": "rule", "text": "The outcome" },
+        { "type": "reflect", "text": "Marketers now add test customers at the moment they need them, inside the same flow, so the last step before approval no longer holds a campaign up. Member Care stays free of one-off profiles." },
+        { "type": "statement", "text": "No tickets. No waiting. No duplicate profiles." }
+      ]
+    }
+  ]
+}
